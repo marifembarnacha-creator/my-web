@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Marife's student portfolio, education, skills, and interests.">
+
+    <title>Marife | Student Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    
+    <header class="navbar">
+        <a href="#home" class="logo" aria-label="Marife home">
+            <span>✦</span> Marife
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="nav-menu" class="nav-menu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#favorites" class="nav-link">Interests</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <span class="nav-badge">Student Portfolio</span>
+    </header>
+
+    <main>
+      
+        <section id="home" class="hero">
+            <div class="hero-decoration hero-decoration-one"></div>
+            <div class="hero-decoration hero-decoration-two"></div>
+
+            <div class="hero-content reveal">
+                <p class="eyebrow"><span></span> Welcome to my portfolio</p>
+
+                <h1>Hello, I'm<br><span>Marife.</span></h1>
+
+                <p class="hero-description">
+                    A student passionate about learning, creativity,
+                    and discovering new experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="button button-primary">
+                        About Me <span>↗</span>
+                    </a>
+                    <a href="#contact" class="button button-outline">
+                        Contact Me
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    <span class="note-line"></span>
+                    Learning something new, every day.
+                </p>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="portrait-shape"></div>
+
+               
+<div class="portrait-frame">
+    <img
+        src="me.jpg"
+        alt="Portrait of Marife"
+        class="profile-image"
+        id="profile-photo"
+    >
+</div>
+
+<div class="photo-controls">
+    <label for="photo-upload" class="photo-upload-btn">
+        ✦ Change Photo
+    </label>
+
+    <input
+        type="file"
+        id="photo-upload"
+        accept="image/jpeg,image/png,image/webp"
+        hidden
+    >
+
+    <button
+        type="button"
+        id="remove-photo"
+        class="remove-photo-btn"
+    >
+        Remove Photo
+    </button>
+
+    <p id="photo-status" role="status" aria-live="polite"></p>
+</div>
+
+                <div class="portrait-caption">
+                    <span>MY JOURNEY</span>
+                    <strong>Dream. Learn. Grow.</strong>
+                </div>
+
+                <span class="floating-star star-one">✳</span>
+                <span class="floating-star star-two">✦</span>
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span></span> Scroll to explore
+            </a>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="section-heading reveal">
+                <span class="section-number">01</span>
+                <div>
+                    <p class="eyebrow">A little introduction</p>
+                    <h2>About Me</h2>
+                </div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p class="lead">
+                        Hello! I'm <strong>Marife</strong>, a student who
+                        enjoys learning new things and expressing creativity
+                        through different activities.
+                    </p>
+
+                    <p>
+                        I created this webpage as a representation of myself,
+                        my interests, my education, and the things that
+                        inspire me as a student.
+                    </p>
+
+                    <p>
+                        I believe every experience is an opportunity to learn,
+                        grow, and become a better version of myself.
+                    </p>
+
+                    <div class="signature">
+                        <span>✦</span>
+                        <span>Always learning, always growing.</span>
+                    </div>
+                </div>
+
+                <div class="info-card reveal">
+                    <div class="info-card-heading">
+                        <span class="info-symbol">✦</span>
+                        <h3>Personal Information</h3>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Name</span>
+                        <span>Marife</span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Occupation</span>
+                        <span>Student</span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Location</span>
+                        <span>Philippines</span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Status</span>
+                        <span class="status">
+                            <i></i> Currently studying
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section section-soft">
+            <div class="section-heading reveal">
+                <span class="section-number">02</span>
+                <div>
+                    <p class="eyebrow">Building my future</p>
+                    <h2>Education</h2>
+                </div>
+            </div>
+
+            <article class="education-card reveal">
+                <div class="education-illustration" aria-hidden="true">
+                    <span>✧</span>
+                    <div class="graduation-icon">🎓</div>
+                    <p>Knowledge is a journey.</p>
+                </div>
+
+                <div class="education-content">
+                    <p class="eyebrow">Currently studying</p>
+                    <h3>Bachelor of Science in<br>Information Technology</h3>
+
+                    <p>
+                        I am focused on developing new skills, gaining
+                        knowledge, and preparing for future opportunities
+                        in the world of technology.
+                    </p>
+
+                    <div class="tag-list">
+                        <span>Learning</span>
+                        <span>Creativity</span>
+                        <span>Growth</span>
+                    </div>
+                </div>
+
+                <div class="education-quote">
+                    <span class="quote-mark">“</span>
+                    <p>Education is the key to unlocking a brighter future.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="section-heading reveal">
+                <span class="section-number">03</span>
+                <div>
+                    <p class="eyebrow">What I bring</p>
+                    <h2>My Skills</h2>
+                </div>
+            </div>
+
+            <p class="section-intro reveal">
+                Skills I value as I continue learning and growing.
+            </p>
+
+            <div class="skills-grid">
+                <article class="skill-card reveal">
+                    <div class="card-top">
+                        <span class="skill-icon">✧</span>
+                        <span class="card-number">01</span>
+                    </div>
+                    <h3>Creativity</h3>
+                    <p>
+                        Exploring ideas and finding creative ways
+                        to express myself.
+                    </p>
+                    <span class="card-accent"></span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="card-top">
+                        <span class="skill-icon">⌁</span>
+                        <span class="card-number">02</span>
+                    </div>
+                    <h3>Communication</h3>
+                    <p>
+                        Valuing clear communication and learning
+                        from the people around me.
+                    </p>
+                    <span class="card-accent"></span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <div class="card-top">
+                        <span class="skill-icon">↗</span>
+                        <span class="card-number">03</span>
+                    </div>
+                    <h3>Learning</h3>
+                    <p>
+                        Staying curious and improving my knowledge
+                        and abilities.
+                    </p>
+                    <span class="card-accent"></span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Interests -->
+        <section id="favorites" class="section section-soft">
+            <div class="section-heading reveal">
+                <span class="section-number">04</span>
+                <div>
+                    <p class="eyebrow">Things I enjoy</p>
+                    <h2>My Interests</h2>
+                </div>
+            </div>
+
+            <p class="section-intro reveal">
+                Little things that bring inspiration and joy to my day.
+            </p>
+
+            <div class="favorites-grid">
+                <article class="favorite-card reveal">
+                    <span class="favorite-icon">♫</span>
+                    <h3>Music</h3>
+                    <p>Listening to songs that match my mood and brighten my day.</p>
+                    <span class="favorite-index">01 / INTEREST</span>
+                </article>
+
+                <article class="favorite-card reveal">
+                    <span class="favorite-icon">▣</span>
+                    <h3>Movies</h3>
+                    <p>Discovering interesting stories, characters, and perspectives.</p>
+                    <span class="favorite-index">02 / INTEREST</span>
+                </article>
+
+                <article class="favorite-card reveal">
+                    <span class="favorite-icon">◎</span>
+                    <h3>Photography</h3>
+                    <p>Capturing meaningful moments and preserving memories.</p>
+                    <span class="favorite-index">03 / INTEREST</span>
+                </article>
+
+                <article class="favorite-card reveal">
+                    <span class="favorite-icon">♡</span>
+                    <h3>Creativity</h3>
+                    <p>Exploring designs, ideas, and ways to express myself.</p>
+                    <span class="favorite-index">04 / INTEREST</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section">
+            <div class="contact-decoration">✳</div>
+
+            <div class="contact-content reveal">
+                <p class="eyebrow">Let's connect</p>
+                <h2>Thank you for<br><span>being here.</span></h2>
+
+                <p>
+                    Thank you for taking the time to learn a little
+                    more about me and my journey as a student.
+                </p>
+
+                <button type="button" class="button button-light"
+                        id="hello-button">
+                    Say Hello <span>✦</span>
+                </button>
+
+                <p id="hello-message" class="hello-message"
+                   role="status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="footer-logo">✦ Marife</a>
+        <p>My Personal Student Portfolio</p>
+
+        <div class="footer-divider"></div>
+
+        <p class="copyright">© <span id="year">2026</span> Marife.
+            Made with <span class="heart">♡</span>
+        </p>
+    </footer>
+
+</body>
+</html>
